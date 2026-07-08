@@ -1,0 +1,10 @@
+set(SOURCES "${SOURCES}"
+    "${CMAKE_CURRENT_SOURCE_DIR}/co2.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/temp_humi.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/pir.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/radar.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/wifi.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/nearlink.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/vehicle_status.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/tricolored.c"
+    PARENT_SCOPE)
